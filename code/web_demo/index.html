@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>工业装配件缺失检测演示</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <h1>工业装配件缺失检测演示</h1>
+          <p>原视频实时叠加目标外接框、OK/NG/SKIP 与异常分数</p>
+        </div>
+        <div class="status" id="status">加载中</div>
+      </header>
+
+      <section class="controls" aria-label="控制区">
+        <div class="segmented" id="videoButtons"></div>
+        <label class="toggle">
+          <input type="checkbox" id="showSkip" />
+          <span>显示 SKIP</span>
+        </label>
+        <label class="toggle">
+          <input type="checkbox" id="showRoi" />
+          <span>显示辅助框</span>
+        </label>
+        <button id="jumpTest" type="button">跳到测试段</button>
+        <button id="jumpNg" type="button">跳到 NG 片段</button>
+      </section>
+
+      <section class="stage">
+        <div class="videoWrap">
+          <video id="video" controls playsinline preload="metadata"></video>
+          <canvas id="overlay"></canvas>
+        </div>
+        <aside class="panel">
+          <div class="metric">
+            <span>视频</span>
+            <strong id="videoName">-</strong>
+          </div>
+          <div class="metric">
+            <span>帧号</span>
+            <strong id="frameText">-</strong>
+          </div>
+          <div class="metric">
+            <span>当前检测</span>
+            <strong id="countsText">-</strong>
+          </div>
+          <div class="legend">
+            <div><span class="swatch ok"></span>OK</div>
+            <div><span class="swatch ng"></span>NG</div>
+            <div><span class="swatch skip"></span>SKIP</div>
+          </div>
+          <div class="table" id="slotTable"></div>
+        </aside>
+      </section>
+    </main>
+    <script src="demo_data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

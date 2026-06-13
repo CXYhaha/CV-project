@@ -1,0 +1,8 @@
+opencv-python
+numpy
+PyYAML
+tqdm
+torch
+torchvision
+scikit-learn
+pandas

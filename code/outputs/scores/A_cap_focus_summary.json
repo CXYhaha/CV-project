@@ -1,0 +1,61 @@
+{
+  "video": "A",
+  "method": "cap_focus_rule",
+  "samples": 248,
+  "elapsed_sec": 50.4073,
+  "sec_per_image": 0.20325515443278896,
+  "tp": 150,
+  "tn": 80,
+  "fp": 13,
+  "fn": 5,
+  "total": 248,
+  "accuracy": 0.9274193548387096,
+  "precision_ng": 0.9202453987730062,
+  "recall_ng": 0.967741935483871,
+  "f1_ng": 0.9433962264150944,
+  "rules": {
+    "left": {
+      "feature": "focus_edge",
+      "threshold": 0.11114613500000001,
+      "direction": "lt",
+      "tp": 62,
+      "tn": 30,
+      "fp": 6,
+      "fn": 2,
+      "total": 100,
+      "accuracy": 0.92,
+      "precision_ng": 0.9117647058823529,
+      "recall_ng": 0.96875,
+      "f1_ng": 0.9393939393939394
+    },
+    "middle": {
+      "feature": "focus_edge",
+      "threshold": 0.13783466,
+      "direction": "lt",
+      "tp": 69,
+      "tn": 23,
+      "fp": 5,
+      "fn": 0,
+      "total": 97,
+      "accuracy": 0.9484536082474226,
+      "precision_ng": 0.9324324324324325,
+      "recall_ng": 1.0,
+      "f1_ng": 0.965034965034965
+    },
+    "right": {
+      "feature": "focus_edge",
+      "threshold": 0.07311796500000001,
+      "direction": "lt",
+      "tp": 19,
+      "tn": 27,
+      "fp": 2,
+      "fn": 3,
+      "total": 51,
+      "accuracy": 0.9019607843137255,
+      "precision_ng": 0.9047619047619048,
+      "recall_ng": 0.8636363636363636,
+      "f1_ng": 0.8837209302325582
+    }
+  },
+  "predictions": "D:\\cv\\大作业三\\我的大作业03\\outputs\\scores\\A_cap_focus_predictions.csv"
+}

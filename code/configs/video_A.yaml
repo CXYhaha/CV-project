@@ -1,0 +1,29 @@
+video_path: ../data/video_A.mp4
+name: A
+sample_stride: 5
+laplacian_thresh: 120
+motion_thresh: 999
+train_frame_range:
+- 0
+- 11000
+test_frame_range:
+- 11362
+- 14108
+roi: null
+crop_size: 256
+rois:
+  left:
+  - 638
+  - 314
+  - 448
+  - 550
+  middle:
+  - 1116
+  - 259
+  - 442
+  - 619
+  right:
+  - 1568
+  - 276
+  - 352
+  - 559

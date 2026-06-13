@@ -1,0 +1,22 @@
+# Local-only course assets
+data/
+report/
+*.docx
+~$*
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Large regenerated artifacts
+code/outputs/frames/
+code/outputs/rois/
+code/outputs/memory_bank/
+*.pt
+*.pth
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
